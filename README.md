@@ -1,4 +1,4 @@
-# SERTUL-GAME
+# Sertul-Game
 
 <p align="center">
   <img src="assets/sertul-controller.png" alt="Sertul-Game Logo" width="130">
