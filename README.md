@@ -22,7 +22,7 @@
 
 ## Über das Spiel
 
-**Sertul-Game** ist ein inoffizielles Fan-Game, das von **SertulGames** inspiriert wurde.
+**Sertul-Game** ist ein offizielles Fan-Game, das von **SertulGames** inspiriert wurde.
 
 In diesem kleinen Arcade-Spiel erwartet dich eine eigene Gaming-Welt im Stil eines nostalgischen Computers. Steuere den Sertul-Controller durch einen Hindernisparcours, sammle wertvolle Taler und Diamanten und versuche, deinen persönlichen Highscore immer weiter zu verbessern.
 
