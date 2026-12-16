@@ -1,4 +1,4 @@
-# 🎮 SERTUL-GAME
+# SERTUL-GAME
 
 <p align="center">
   <strong>Das inoffizielle Fan-Game rund um SertulGames!</strong>
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/logo.png" alt="SertulGames Logo" width="120">
+  <img src="sertul-game-1.0/assets/logo.png" alt="SertulGames Logo" width="120">
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ---
 
-## 📖 Über das Spiel
+## Über das Spiel
 
 **Sertul-Game** ist ein inoffizielles Fan-Game, das von **SertulGames** inspiriert wurde.
 
@@ -29,9 +29,9 @@ Doch es geht nicht nur um den nächsten Rekord: Mit dem verdienten Geld kannst d
 
 Wie weit schaffst du es?
 
-## ✨ Features
+## Features
 
-### 🕹️ Arcade-Gameplay
+### Arcade-Gameplay
 - Einfaches, aber herausforderndes Spielprinzip.
 - Steuere den Sertul-Controller durch einen Hindernisparcours.
 - Weiche grünen Röhren und Hindernissen aus.
@@ -39,7 +39,7 @@ Wie weit schaffst du es?
 - Der Schwierigkeitsgrad steigt mit deinem Punktestand.
 - Versuche, deinen persönlichen Rekord zu schlagen!
 
-### 🪙 Taler & Diamanten
+### Taler & Diamanten
 - Sammle Taler während deiner Spielrunden.
 - Diamanten sind besonders wertvoll und bringen zusätzliche Belohnungen.
 - Erhalte einen zusätzlichen Rundenbonus.
@@ -61,7 +61,7 @@ Im eigenen Store kannst du deinen Spielcharakter mit verschiedenen Verbesserunge
 
 Jedes Upgrade kann mehrfach verbessert werden. Arbeite dich bis zur maximalen Ausbaustufe hoch!
 
-### 🎨 Verschiedene Themes
+### Verschiedene Themes
 
 Gestalte deine Spielwelt mit unterschiedlichen Designs:
 
@@ -89,13 +89,13 @@ Beispiele:
 
 Für freigeschaltete Erfolge erhältst du zusätzliche Taler!
 
-### 📈 Level- & XP-System
+### Level- & XP-System
 - Sammle Erfahrungspunkte durch deine Spielrunden.
 - Steige im Level auf.
 - Erhalte Taler als Belohnung für Levelaufstiege.
 - Verfolge deinen Fortschritt und arbeite dich immer weiter nach oben.
 
-### 💾 Speichersystem
+### Speichersystem
 Dein Fortschritt wird automatisch im Browser gespeichert.
 
 Gespeichert werden unter anderem:
@@ -167,7 +167,7 @@ Beim ersten Start einmal klicken oder eine Taste drücken, damit der Browser die
 
 ---
 
-## 🎵 Eigene Hintergrundmusik
+## Eigene Hintergrundmusik
 
 Du kannst eine eigene Hintergrundmusik verwenden.
 
@@ -181,7 +181,7 @@ Ist keine entsprechende Datei vorhanden, verwendet das Spiel automatisch seine e
 
 ---
 
-## 🛠️ Technologien
+## Technologien
 
 Das Projekt wurde mit klassischen Webtechnologien umgesetzt:
 
@@ -197,7 +197,7 @@ Das Spiel benötigt keine separate Datenbank oder ein Backend.
 
 ---
 
-## 📁 Projektstruktur
+## Projektstruktur
 
 ```text
 Sertul-Game/
