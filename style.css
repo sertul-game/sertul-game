@@ -1,0 +1,1117 @@
+*{box-sizing:border-box}
+:root{
+  --xp-blue:#0054e3;
+  --xp-blue-dark:#003399;
+  --xp-beige:#ece9d8;
+  --console-green:#36b336;
+  --console-green-bright:#5ce65c;
+}
+
+html,body{
+  margin:0;min-height:100%;
+  background:#14171a;
+  color:#111;
+  font-family:"Tahoma","DM Sans",sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:18px;
+  overflow-x:hidden;
+}
+
+.room{
+  width:min(1260px,100%);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+/* =========================================================
+   FERNSEHER-GEHÄUSE
+   ========================================================= */
+.tv-cabinet{
+  width:100%;
+  background:#343940;
+  border:4px solid #1c1f23;
+  border-radius:26px;
+  padding:16px 24px 18px;
+  box-shadow:
+    0 28px 70px rgba(0,0,0,0.85),
+    inset 0 2px 0 rgba(255,255,255,0.14),
+    inset 0 -4px 0 rgba(0,0,0,0.45);
+}
+
+.tv-top-badge{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 12px 10px;
+  color:#aeb6bf;
+  font:700 11px "Space Grotesk",sans-serif;
+  letter-spacing:2px;
+}
+.tv-brand{
+  color:#d7dde3;
+  background:#23272c;
+  padding:3px 10px;
+  border-radius:4px;
+  border:1px solid #454c54;
+}
+.tv-channel{
+  font-size:10px;
+  color:#79e079;
+}
+
+.tv-bezel{
+  background:#15181b;
+  padding:14px;
+  border-radius:20px;
+  border:3px solid #22262b;
+  box-shadow:inset 0 6px 18px rgba(0,0,0,0.9);
+}
+
+.tv-screen{
+  position:relative;
+  width:100%;
+  aspect-ratio:16/9;
+  max-height:calc(100vh - 165px);
+  overflow:hidden;
+  background:#0a1118;
+  border-radius:14px;
+  border:2px solid #090b0d;
+  box-shadow:inset 0 0 28px rgba(0,0,0,0.65);
+}
+
+canvas{
+  display:block;
+  width:100%;
+  height:100%;
+  touch-action:manipulation;
+}
+
+.crt-glass{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  z-index:8;
+  background:repeating-linear-gradient(
+    0deg,
+    rgba(0,0,0,0.05) 0px,
+    rgba(0,0,0,0.05) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  box-shadow:inset 0 0 36px rgba(0,0,0,0.4);
+}
+
+/* TV Bedienleiste unten */
+.tv-bottom-bar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 16px 2px;
+  gap:20px;
+}
+
+.tv-speakers{
+  display:flex;
+  gap:6px;
+}
+.tv-speakers i{
+  display:block;
+  width:4px;
+  height:18px;
+  background:#1b1e22;
+  border-radius:2px;
+  box-shadow:0 1px 0 rgba(255,255,255,0.08);
+}
+
+.tv-controls{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.tv-hw-btn{
+  background:#23272c;
+  color:#cfd6de;
+  border:2px solid #181b1f;
+  border-radius:5px;
+  padding:5px 12px;
+  font:700 10px "Space Grotesk",sans-serif;
+  letter-spacing:1px;
+  cursor:pointer;
+  box-shadow:0 2px 0 #111316, inset 0 1px 0 rgba(255,255,255,0.12);
+}
+.tv-hw-btn:active{
+  transform:translateY(1px);
+  box-shadow:none;
+}
+
+.tv-power-group{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-left:8px;
+}
+.tv-power-led{
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:#4ce64c;
+  box-shadow:0 0 8px #4ce64c;
+}
+.tv-power-btn{
+  width:28px;
+  height:28px;
+  border-radius:50%;
+  background:#25292e;
+  color:#e2e8f0;
+  border:2px solid #14171a;
+  font-size:13px;
+  display:grid;
+  place-items:center;
+  cursor:pointer;
+  box-shadow:0 2px 0 #0f1114, inset 0 1px 0 rgba(255,255,255,0.15);
+}
+.tv-power-btn:active{transform:translateY(1px)}
+
+.overlay,.boot-screen{position:absolute;inset:0}
+.overlay[hidden],.hud[hidden],.boot-screen[hidden],.start-tip[hidden]{display:none}
+
+/* =========================================================
+   BOOT SCREEN — WINDOWS XP + KONSOLEN-RING (Klare Flächen)
+   ========================================================= */
+.boot-screen{
+  z-index:10;
+  background:#000000;
+  color:#ffffff;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  transition:opacity .45s ease;
+}
+.boot-screen.fade{opacity:0;pointer-events:none}
+
+.boot-xp-bar-top{
+  height:6px;
+  background:#003399;
+  border-bottom:2px solid #36b336;
+}
+.boot-xp-bar-bottom{
+  height:36px;
+  background:#003399;
+  border-top:2px solid #3b7be6;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 24px;
+  font-size:11px;
+  color:#d9e6ff;
+}
+
+.boot-center{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:22px;
+}
+
+.boot-logo-row{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.boot-ring-logo{
+  width:82px;
+  height:82px;
+  border-radius:50%;
+  background:#1b2226;
+  border:4px solid #36b336;
+  display:grid;
+  place-items:center;
+  box-shadow:0 0 24px rgba(54,179,54,0.45);
+  animation:ringPulse 1.4s ease-in-out infinite;
+}
+.ring-inner{
+  font:800 44px "Space Grotesk",sans-serif;
+  color:#5ce65c;
+}
+
+.boot-title-stack{
+  display:flex;
+  flex-direction:column;
+}
+.boot-os-tag{
+  font:700 12px "Tahoma",sans-serif;
+  color:#6bb3ff;
+  letter-spacing:2px;
+}
+.boot-word{
+  font:800 42px "Space Grotesk",sans-serif;
+  letter-spacing:-1px;
+  color:#ffffff;
+}
+
+/* Klassischer Windows XP Ladebalken */
+.xp-loader-box{
+  width:210px;
+  height:20px;
+  border:2px solid #8a99ad;
+  border-radius:4px;
+  padding:3px;
+  background:#0a0d12;
+  overflow:hidden;
+  position:relative;
+}
+.xp-loader-blocks{
+  display:flex;
+  gap:4px;
+  height:100%;
+  width:54px;
+  animation:xpSlide 1.35s linear infinite;
+}
+.xp-loader-blocks span{
+  flex:1;
+  background:#36b336;
+  border-radius:1px;
+}
+
+.boot-sub{
+  font:700 12px "Tahoma",sans-serif;
+  color:#b8c7d9;
+  letter-spacing:1px;
+}
+
+/* =========================================================
+   HAUPTMENÜ — WINDOWS XP FENSTER + KONSOLEN-ELEMENTE
+   ========================================================= */
+.home{
+  z-index:5;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px 24px 54px;
+  background:rgba(12, 24, 38, 0.3);
+}
+
+.xp-window{
+  background:var(--xp-beige);
+  border:3px solid var(--xp-blue);
+  border-radius:8px 8px 4px 4px;
+  box-shadow:0 14px 36px rgba(0,0,0,0.65);
+  overflow:hidden;
+}
+
+.menu-window{
+  width:min(820px, 92%);
+  animation:winPop .35s ease-out;
+}
+
+.xp-titlebar{
+  height:34px;
+  background:var(--xp-blue);
+  border-bottom:2px solid var(--xp-blue-dark);
+  color:#ffffff;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 10px;
+  font:700 13px "Tahoma",sans-serif;
+  text-shadow:1px 1px 0 #002266;
+}
+.xp-title-left{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.xp-orb-icon{
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  background:#36b336;
+  border:1.5px solid #ffffff;
+  color:#fff;
+  font:800 11px "Space Grotesk",sans-serif;
+  display:grid;
+  place-items:center;
+}
+.xp-orb-icon.red{background:#d93829}
+
+.xp-title-buttons{
+  display:flex;
+  gap:4px;
+}
+.xp-title-buttons span{
+  width:21px;
+  height:21px;
+  border-radius:3px;
+  border:1px solid #ffffff;
+  background:#2b71f0;
+  color:#fff;
+  font:700 12px "Tahoma",sans-serif;
+  display:grid;
+  place-items:center;
+}
+.xp-title-buttons span.xp-btn-close{
+  background:#d94126;
+}
+
+.xp-window-body{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:26px 28px;
+  gap:24px;
+}
+
+.menu-left{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.console-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:#1f262b;
+  color:#79f279;
+  border:2px solid #36b336;
+  border-radius:99px;
+  padding:4px 12px;
+  font:700 10px "Tahoma",sans-serif;
+  letter-spacing:1px;
+}
+.pill-led{
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:#5ce65c;
+  animation:ledBlink 1.2s infinite;
+}
+
+h1{
+  font:800 clamp(38px,5vw,60px)/1 "Space Grotesk",sans-serif;
+  letter-spacing:-2px;
+  color:#14213d;
+  margin:14px 0 18px;
+}
+
+.xp-groupbox{
+  width:100%;
+  border:1px solid #b8b39e;
+  border-radius:4px;
+  padding:12px 14px 10px;
+  margin-bottom:20px;
+  position:relative;
+  background:#f6f4ec;
+}
+.groupbox-title{
+  position:absolute;
+  top:-9px;
+  left:10px;
+  background:#f6f4ec;
+  padding:0 6px;
+  font:700 11px "Tahoma",sans-serif;
+  color:#003399;
+}
+
+.stats-row{
+  display:flex;
+  gap:24px;
+}
+.stat-cell{
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+}
+.stat-cell span{
+  font:700 10px "Tahoma",sans-serif;
+  color:#5b626e;
+}
+.stat-cell strong{
+  font:800 24px "Space Grotesk",sans-serif;
+  color:#111827;
+}
+
+.menu-buttons{
+  width:100%;
+}
+
+.xp-play-btn{
+  width:100%;
+  height:52px;
+  background:#36b336;
+  color:#ffffff;
+  border:2px solid #1e7a1e;
+  border-radius:6px;
+  padding:0 22px;
+  font:800 16px "Tahoma",sans-serif;
+  letter-spacing:1px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  cursor:pointer;
+  text-shadow:1px 1px 0 #165916;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,0.35), 0 3px 0 #165916;
+}
+.xp-play-btn:hover{
+  background:#3ec93e;
+}
+.xp-play-btn:active{
+  transform:translateY(2px);
+  box-shadow:none;
+}
+
+.controls-bar{
+  margin-top:16px;
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+  font:700 11px "Tahoma",sans-serif;
+  color:#3c434d;
+}
+kbd{
+  background:#ffffff;
+  border:1px solid #8c8878;
+  border-bottom-width:2px;
+  border-radius:3px;
+  padding:2px 6px;
+  font:700 10px "Tahoma",sans-serif;
+  color:#111;
+}
+
+.menu-right{
+  width:270px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.character-card{
+  width:255px;
+  height:255px;
+  background:#dce8f7;
+  border:2px solid #7f9db9;
+  border-radius:8px;
+  display:grid;
+  place-items:center;
+  padding:12px;
+  box-shadow:inset 0 2px 6px rgba(0,0,0,0.12);
+}
+.character-card img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  animation:bobSlow 3s ease-in-out infinite;
+}
+
+/* Windows XP Taskleiste */
+.xp-taskbar{
+  position:absolute;
+  left:0;right:0;bottom:0;
+  height:36px;
+  background:#245edb;
+  border-top:2px solid #4982f5;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding-right:8px;
+  z-index:6;
+}
+
+.xp-start-btn{
+  height:100%;
+  background:#36b336;
+  color:#ffffff;
+  border:0;
+  border-right:2px solid #1d6e1d;
+  border-radius:0 10px 10px 0;
+  padding:0 16px 0 10px;
+  font:italic 800 15px "Tahoma",sans-serif;
+  display:flex;
+  align-items:center;
+  gap:7px;
+  cursor:pointer;
+  text-shadow:1px 1px 1px #144d14;
+}
+.xp-start-btn:hover{background:#3ec73e}
+.start-orb{
+  font-style:normal;
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  background:#ffffff;
+  color:#36b336;
+  font:800 12px "Space Grotesk",sans-serif;
+  display:grid;
+  place-items:center;
+}
+
+.xp-task-tab{
+  margin-left:10px;
+  margin-right:auto;
+  height:26px;
+  padding:0 16px;
+  background:#1941a5;
+  border:1px solid #0f2c75;
+  border-radius:3px;
+  color:#ffffff;
+  font:700 11px "Tahoma",sans-serif;
+  display:flex;
+  align-items:center;
+}
+
+.xp-tray{
+  height:28px;
+  background:#0f8dea;
+  border:1px solid #0968b0;
+  border-radius:3px;
+  padding:0 10px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:#ffffff;
+  font:700 11px "Tahoma",sans-serif;
+}
+.tray-sound-stack{
+  position:relative;
+  display:flex;
+  align-items:center;
+  height:100%;
+}
+.tray-reset{
+  position:absolute;
+  right:-5px;
+  bottom:calc(100% + 3px);
+  white-space:nowrap;
+  padding:4px 7px;
+  border:1px solid #174b9e;
+  border-radius:3px;
+  background:linear-gradient(#55a5ff,#1766cb);
+  box-shadow:0 1px 2px rgba(0,0,0,.35),inset 0 1px rgba(255,255,255,.35);
+  color:#fff;
+  font:700 9px "Tahoma",sans-serif;
+  text-shadow:1px 1px #17417f;
+  cursor:pointer;
+}
+.tray-reset:hover{background:linear-gradient(#76b8ff,#2478df)}
+.tray-reset:active{transform:translateY(1px)}
+.tray-sound{
+  background:transparent;
+  border:0;
+  color:#ffffff;
+  font:700 11px "Tahoma",sans-serif;
+  display:flex;
+  align-items:center;
+  gap:5px;
+  cursor:pointer;
+  padding:0;
+}
+
+/* =========================================================
+   IN-GAME HUD & DIALOGE
+   ========================================================= */
+.hud{
+  position:absolute;
+  top:14px;
+  left:14px;
+  z-index:4;
+  pointer-events:none;
+}
+.hud-window{
+  background:var(--xp-beige);
+  border:2px solid var(--xp-blue);
+  border-radius:6px 6px 4px 4px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.45);
+  overflow:hidden;
+  min-width:210px;
+}
+.hud-win-bar{
+  background:var(--xp-blue);
+  color:#fff;
+  padding:4px 10px;
+  font:700 10px "Tahoma",sans-serif;
+  display:flex;
+  justify-content:space-between;
+  gap:14px;
+}
+.hud-esc{color:#cde0ff}
+.hud-win-body{
+  display:flex;
+  align-items:center;
+  justify-content:space-around;
+  padding:8px 14px;
+}
+.hud-item{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.hud-item small{
+  font:700 9px "Tahoma",sans-serif;
+  color:#5b626e;
+}
+.hud-item strong,.hud-item b{
+  font:800 28px/1 "Space Grotesk",sans-serif;
+  color:#111827;
+}
+.hud-item b{color:#1e7a1e}
+.hud-sep{
+  width:1px;
+  height:28px;
+  background:#c2bda8;
+}
+
+.start-tip{
+  position:absolute;
+  bottom:22px;
+  left:50%;
+  transform:translateX(-50%);
+  z-index:4;
+  background:var(--xp-beige);
+  color:#111;
+  border:2px solid var(--xp-blue);
+  border-radius:6px;
+  padding:8px 16px;
+  font:700 12px "Tahoma",sans-serif;
+  box-shadow:0 6px 16px rgba(0,0,0,0.45);
+  white-space:nowrap;
+}
+
+.modal{
+  z-index:7;
+  display:grid;
+  place-items:center;
+  background:rgba(0,0,0,0.5);
+}
+.dialog-window{
+  width:min(390px, 88%);
+  animation:winPop .25s ease-out;
+}
+.dialog-body{
+  padding:24px 26px;
+  text-align:center;
+}
+.dialog-body h2{
+  font:800 34px "Space Grotesk",sans-serif;
+  color:#14213d;
+  margin:0 0 16px;
+}
+.dialog-stats{
+  display:flex;
+  justify-content:center;
+  gap:36px;
+  background:#f6f4ec;
+  border:1px solid #b8b39e;
+  border-radius:4px;
+  padding:12px;
+  margin-bottom:20px;
+}
+.dialog-stats div{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+}
+.dialog-stats span{
+  font:700 10px "Tahoma",sans-serif;
+  color:#5b626e;
+}
+.dialog-stats strong{
+  font:800 30px "Space Grotesk",sans-serif;
+  color:#111827;
+}
+.dialog-actions{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.xp-sec-btn{
+  width:100%;
+  height:40px;
+  background:#f3f1e6;
+  color:#1f2937;
+  border:1px solid #7f9db9;
+  border-radius:4px;
+  font:700 12px "Tahoma",sans-serif;
+  cursor:pointer;
+}
+.xp-sec-btn:hover{background:#ffffff}
+
+/* Keyframes */
+@keyframes xpSlide{
+  0%{transform:translateX(-60px)}
+  100%{transform:translateX(215px)}
+}
+@keyframes ringPulse{
+  50%{transform:scale(1.05)}
+}
+@keyframes ledBlink{
+  50%{opacity:0.4}
+}
+@keyframes bobSlow{
+  50%{transform:translateY(-8px)}
+}
+@keyframes winPop{
+  0%{transform:scale(0.92);opacity:0}
+  100%{transform:scale(1);opacity:1}
+}
+
+@media(max-width:760px){
+  body{padding:8px}
+  .tv-cabinet{padding:10px 12px 12px;border-radius:16px}
+  .tv-bezel{padding:8px;border-radius:12px}
+  .xp-window-body{flex-direction:column;padding:16px}
+  .menu-right{width:140px}
+  .character-card{width:130px;height:130px}
+  h1{font-size:32px;margin:8px 0 12px}
+}
+
+/* =========================================================
+   V5 — Logo, Monitorfuß, Store, Taler, Toasts
+   ========================================================= */
+[hidden]{display:none!important}
+
+/* Monitor skaliert samt Fuß in die Fensterhöhe */
+.room{
+  width:min(1260px,100%,calc((100vh - 300px) * 16 / 9 + 92px));
+  min-width:min(100%,360px);
+}
+.tv-screen{max-height:none;--ui:1}
+
+/* UI-Fenster skalieren mit dem Bildschirm (--ui wird per JS gesetzt) */
+.xp-window,.hud-window{scale:var(--ui,1)}
+.hud-window{transform-origin:top left}
+
+/* Logo des Betriebssystems */
+.boot-ring-logo{
+  width:108px;height:108px;padding:0;overflow:hidden;
+  border:4px solid #ffffff;background:#1b2226;
+  box-shadow:0 0 28px rgba(108,200,255,0.55);
+}
+.boot-ring-logo img{width:100%;height:100%;display:block;border-radius:50%}
+.xp-orb-icon{
+  width:24px;height:24px;overflow:hidden;padding:0;
+  background:#ffffff;border:1.5px solid #ffffff;
+}
+.xp-orb-icon img{width:100%;height:100%;display:block;border-radius:50%}
+.start-orb{
+  width:24px;height:24px;overflow:hidden;padding:0;
+  border:1.5px solid #ffffff;
+}
+.start-orb img{width:100%;height:100%;display:block;border-radius:50%}
+
+/* Monitorfuß */
+.tv-stand{
+  position:relative;
+  width:min(380px,40%);
+  display:flex;flex-direction:column;align-items:center;
+  margin-top:-2px;
+}
+.stand-neck{
+  width:34%;height:46px;
+  background:#2c3036;
+  clip-path:polygon(10% 0,90% 0,100% 100%,0 100%);
+  box-shadow:inset 10px 0 0 rgba(255,255,255,0.07);
+}
+.stand-base{
+  width:100%;height:16px;
+  background:#343940;
+  border:3px solid #1c1f23;
+  border-radius:8px 8px 22px 22px / 8px 8px 12px 12px;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,0.14), inset 0 -3px 0 rgba(0,0,0,0.4);
+}
+.stand-shadow{
+  width:112%;height:10px;margin-top:6px;
+  background:rgba(0,0,0,0.55);
+  border-radius:50%;
+  filter:blur(5px);
+}
+
+/* Stats im Menü */
+.stats-row{justify-content:space-between;gap:14px}
+.stat-cell strong{font-size:22px}
+.gold{color:#b7790b!important}
+.xp-bar{
+  margin-top:10px;height:12px;
+  background:#ffffff;border:1px solid #7f9db9;border-radius:3px;padding:1px;
+}
+.xp-bar i{
+  display:block;height:100%;width:0;
+  background:#36b336;border-radius:1px;
+  transition:width .5s ease;
+}
+.xp-bar-label{
+  margin-top:4px;font:700 10px "Tahoma",sans-serif;color:#5b626e;
+}
+.menu-buttons{display:flex;flex-direction:column;gap:8px}
+.store-btn{height:38px}
+.xp-window-body{padding:20px 28px}
+h1{margin:10px 0 14px}
+.xp-groupbox{margin-bottom:16px}
+.controls-bar{margin-top:12px}
+
+.tray-coins{display:flex;align-items:center;gap:4px;font:700 11px "Tahoma",sans-serif}
+.coin-num{color:#b7790b!important}
+.shield-num{color:#1769c9!important}
+
+/* Game-Over-Zusatz */
+.dialog-stats{gap:22px}
+.dialog-note{
+  min-height:16px;margin:-8px 0 14px;
+  font:700 12px "Tahoma",sans-serif;color:#1e7a1e;
+}
+.dialog-note.record{color:#c2410c}
+
+/* Store */
+.shop-window{
+  width:min(820px,94%);
+  height:min(560px,96%);
+  display:flex;flex-direction:column;
+  animation:winPop .25s ease-out;
+}
+.xp-title-buttons button{
+  width:21px;height:21px;border-radius:3px;border:1px solid #ffffff;
+  background:#d94126;color:#fff;font:700 14px/1 "Tahoma",sans-serif;
+  display:grid;place-items:center;cursor:pointer;padding:0;
+}
+.xp-title-buttons button:hover{background:#ef5a3f}
+.shop-head{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 16px 0;
+  border-bottom:2px solid #b8b39e;
+}
+.shop-wallet{
+  font:700 14px "Tahoma",sans-serif;color:#3c434d;padding-bottom:8px;
+}
+.shop-wallet strong{font:800 24px "Space Grotesk",sans-serif;color:#b7790b;margin:0 2px}
+.shop-tabs{display:flex;gap:2px;align-items:flex-end}
+.shop-tab{
+  height:30px;padding:0 16px;
+  background:#d9d6c3;color:#3c434d;
+  border:1px solid #b8b39e;border-bottom:0;border-radius:5px 5px 0 0;
+  font:700 12px "Tahoma",sans-serif;cursor:pointer;
+}
+.shop-tab:hover{background:#e6e3d2}
+.shop-tab.active{
+  background:#f6f4ec;color:#003399;height:34px;
+  margin-bottom:-2px;border-bottom:2px solid #f6f4ec;
+}
+.shop-list{
+  flex:1;overflow-y:auto;padding:12px 16px;
+  background:#f6f4ec;
+  display:flex;flex-direction:column;gap:8px;
+}
+.shop-row{
+  display:flex;align-items:center;gap:14px;
+  background:#ffffff;border:1px solid #b8b39e;border-radius:5px;
+  padding:9px 12px;
+}
+.shop-row.done{background:#eaf6e8;border-color:#7fb77a}
+.shop-row.locked{opacity:.72}
+.shop-icon{
+  width:42px;height:42px;flex:none;
+  background:#dce8f7;border:1px solid #7f9db9;border-radius:6px;
+  display:grid;place-items:center;font-size:22px;
+}
+.shop-info{flex:1;min-width:0}
+.shop-info b{display:block;font:800 14px "Tahoma",sans-serif;color:#14213d}
+.shop-info span{display:block;font:500 11px "Tahoma",sans-serif;color:#5b626e;margin-top:2px}
+.shop-info em{display:block;font:700 11px "Tahoma",sans-serif;color:#1e7a1e;margin-top:3px;font-style:normal}
+.shop-pips{display:flex;gap:4px;margin-top:5px}
+.shop-pips i{width:16px;height:7px;border:1px solid #7f9db9;background:#ffffff;border-radius:1px}
+.shop-pips i.on{background:#36b336;border-color:#1e7a1e}
+.shop-buy,.shop-use{
+  min-width:96px;height:34px;flex:none;
+  background:#36b336;color:#ffffff;
+  border:2px solid #1e7a1e;border-radius:5px;
+  font:800 13px "Tahoma",sans-serif;cursor:pointer;
+  text-shadow:1px 1px 0 #165916;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,0.3), 0 2px 0 #165916;
+}
+.shop-buy:hover:not(:disabled),.shop-use:hover{background:#3ec93e}
+.shop-buy:active:not(:disabled),.shop-use:active{transform:translateY(2px);box-shadow:none}
+.shop-buy:disabled{
+  background:#c9c6b4;border-color:#9b977f;color:#6b6858;
+  text-shadow:none;box-shadow:none;cursor:not-allowed;
+}
+.shop-use.active{background:#1f4fb8;border-color:#0f2c75;text-shadow:none;cursor:default;box-shadow:none}
+.shop-max{
+  min-width:96px;text-align:center;font:800 13px "Tahoma",sans-serif;color:#1e7a1e;
+}
+.swatch{width:42px;height:42px;flex:none;border:1px solid #14213d;border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.swatch i{flex:1;display:block}
+.shop-reward{font:800 12px "Tahoma",sans-serif;color:#b7790b;min-width:96px;text-align:center}
+.shop-foot{
+  padding:7px 16px;background:#ece9d8;border-top:1px solid #b8b39e;
+  font:500 11px "Tahoma",sans-serif;color:#5b626e;
+}
+
+/* XP-Sprechblasen für Erfolge & Level-Ups */
+.toast-area{
+  position:absolute;right:14px;bottom:48px;z-index:9;
+  display:flex;flex-direction:column;gap:8px;align-items:flex-end;
+  pointer-events:none;
+}
+.toast{
+  display:flex;gap:10px;align-items:center;
+  background:#ffffe1;border:1px solid #000000;border-radius:8px;
+  padding:9px 14px 9px 10px;min-width:230px;max-width:340px;
+  box-shadow:0 6px 16px rgba(0,0,0,0.5);
+  font-family:"Tahoma",sans-serif;
+  animation:toastIn .3s ease-out;
+}
+.toast.out{animation:toastOut .35s ease-in forwards}
+.toast-icon{font-size:24px}
+.toast b{display:block;font-size:12px;color:#000}
+.toast span{display:block;font-size:11px;color:#333;margin-top:1px}
+@keyframes toastIn{0%{transform:translateY(16px);opacity:0}100%{transform:none;opacity:1}}
+@keyframes toastOut{100%{transform:translateY(10px);opacity:0}}
+
+@media(max-width:760px){
+  .shop-head{flex-direction:column;align-items:flex-start}
+  .shop-row{gap:8px;padding:7px 8px}
+  .shop-buy,.shop-use,.shop-max,.shop-reward{min-width:70px}
+  .tv-stand{width:50%}
+}
+@media(prefers-reduced-motion:reduce){
+  .toast,.toast.out{animation:none}
+}
+
+/* =========================================================
+   V5.1 — Pixelart-Schreibtisch-Szene
+   ========================================================= */
+html,body{background:#26394a}
+body{display:block;padding:0;min-height:100vh;overflow-x:hidden}
+svg{shape-rendering:crispEdges}
+
+.scene{min-height:100vh;display:flex;flex-direction:column}
+
+/* Wand mit dezentem Pixelraster */
+.wall{
+  position:relative;z-index:1;
+  flex:1 1 auto;
+  display:flex;align-items:flex-end;justify-content:center;
+  padding:20px 12px 0;
+  background-color:#35546b;
+  background-image:
+    linear-gradient(45deg,rgba(255,255,255,0.035) 25%,transparent 25%,transparent 75%,rgba(255,255,255,0.035) 75%),
+    linear-gradient(45deg,rgba(255,255,255,0.035) 25%,transparent 25%,transparent 75%,rgba(255,255,255,0.035) 75%);
+  background-size:8px 8px;
+  background-position:0 0,4px 4px;
+}
+
+/* Poster mit dem Sertul-Logo */
+.poster{
+  position:absolute;left:clamp(16px,7vw,120px);top:clamp(18px,9vh,90px);
+  width:clamp(64px,7vw,104px);aspect-ratio:1;
+  background:#f4efe4;border:5px solid #8b5b34;
+  box-shadow:5px 5px 0 rgba(0,0,0,0.25);
+  padding:6px;
+}
+.poster img{width:100%;height:100%;display:block;image-rendering:pixelated}
+
+/* Aufbau: Konsole | Monitor | Deko */
+.setup{
+  --side:clamp(120px,12vw,176px);
+  width:100%;
+  display:grid;grid-template-columns:1fr auto 1fr;
+  align-items:end;
+}
+.room{
+  width:min(1100px,calc(100vw - 2 * (var(--side) + 36px)),calc((100vh - 380px) * 16 / 9 + 92px));
+  min-width:300px;
+}
+.tv-cabinet{
+  box-shadow:
+    0 14px 30px rgba(0,0,0,0.45),
+    inset 0 2px 0 rgba(255,255,255,0.14),
+    inset 0 -4px 0 rgba(0,0,0,0.45);
+}
+.tv-stand{margin-bottom:-44px;position:relative;z-index:2}
+.stand-shadow{background:rgba(60,35,15,0.45);filter:none;border-radius:2px;height:8px;width:100%}
+
+/* Requisiten auf dem Tisch */
+.prop{position:relative;z-index:2}
+.prop-left{
+  justify-self:end;width:var(--side);
+  margin:0 20px -28px 0;
+}
+.console{position:relative}
+.console svg,.pad svg,.plant svg,.mug svg,.keyboard svg,.mouse svg{display:block;width:100%;height:auto;image-rendering:pixelated}
+.console::after,.plant::after,.mug::after,.pad::after,.keyboard::after,.mouse::after{
+  content:"";position:absolute;left:6%;right:6%;bottom:-5px;height:5px;
+  background:rgba(60,35,15,0.4);
+}
+.pad{position:absolute;left:14%;top:calc(100% + 14px);width:42%}
+.pad{transform:rotate(-8deg)}
+.pad::after{display:none}
+.led{animation:ledPulse 2.4s ease-in-out infinite}
+@keyframes ledPulse{50%{opacity:0.45}}
+
+.prop-right{
+  justify-self:start;
+  margin:0 0 -28px 20px;
+  display:flex;align-items:flex-end;gap:16px;
+}
+.plant{position:relative;width:clamp(52px,5.6vw,84px)}
+.mug{position:relative;width:clamp(24px,2.6vw,38px);margin-bottom:-22px}
+
+/* Schreibtisch */
+.desk{
+  position:relative;z-index:0;flex:none;
+  height:clamp(140px,17vh,180px);
+  background-color:#c99560;
+  background-image:repeating-linear-gradient(90deg,transparent 0 60px,rgba(110,70,35,0.16) 60px 64px);
+  box-shadow:inset 0 4px 0 #dcae7c;
+}
+.desk::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:26%;
+  background:#6d4627;border-top:6px solid #8d5c35;
+}
+.desk-items{
+  position:absolute;left:50%;top:clamp(44px,5.6vh,58px);
+  transform:translateX(-50%);
+  display:flex;align-items:flex-end;gap:clamp(10px,1.6vw,22px);
+  z-index:2;
+}
+.keyboard{position:relative;width:clamp(110px,15vw,200px)}
+.mouse{position:relative;width:clamp(11px,1.5vw,20px)}
+
+@media(max-width:1000px){
+  .poster,.prop{display:none}
+  .setup{display:block}
+  .room{width:min(100%,calc((100vh - 380px) * 16 / 9 + 92px));margin:0 auto}
+}
+@media(max-width:700px){
+  .desk-items{display:none}
+  .desk{height:90px}
+  .room{width:100%;min-width:0}
+}
+@media(prefers-reduced-motion:reduce){.led{animation:none}}
+
+/* Fenster behalten ihr Layout und werden nur skaliert */
+.menu-window{width:min(820px,calc(92% / var(--ui,1)))}
+.dialog-window{width:min(390px,calc(88% / var(--ui,1)))}
+.shop-window{
+  width:min(820px,calc(94% / var(--ui,1)));
+  height:min(560px,calc(96% / var(--ui,1)));
+}
+
+/* Controller liegt allein auf dem Schreibtisch */
+.desk-items{top:12px;align-items:flex-end}
+.desk-controller{
+  display:block;
+  width:clamp(150px,19vw,240px);
+  height:auto;
+  image-rendering:pixelated;
+  filter:drop-shadow(0 7px 2px rgba(45,25,12,.35));
+}
