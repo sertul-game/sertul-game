@@ -4,13 +4,13 @@
   <img src="assets/sertul-controller.png" alt="Sertul-Game Logo" width="130">
 </p>
 
-**Spiele das Spiel hier:** https://sertul-game.github.io/sertul-game/ 
-
 <h3 align="center">Das Fan-Game rund um SertulGames</h3>
 
 <p align="center">
   Steuere den Sertul-Controller, sammle Taler und Diamanten und stelle neue Rekorde auf!
 </p>
+
+**Spiele das Spiel hier:** https://sertul-game.github.io/sertul-game/ 
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-6.0-blue?style=for-the-badge">
