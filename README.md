@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="sertul-game-1.0/assets/logo.png" alt="SertulGames Logo" width="120">
+  <img src="sertul-game-1.0/assets/sertul-controller.png" alt="Sertul-Game" width="120">
 </p>
 
 
@@ -54,11 +54,11 @@ Im eigenen Store kannst du deinen Spielcharakter mit verschiedenen Verbesserunge
 
 | Upgrade | Beschreibung |
 |---|---|
-| 🚪 Weites Tor | Vergrößert den Abstand zwischen den Röhren. |
-| 🧲 Münz-Magnet | Zieht Taler und Diamanten aus der Umgebung an. |
-| 🪙 Taler-Boost | Erhöht den Wert eingesammelter Taler. |
-| 🛡️ Schutzschild | Schützt vor Treffern während einer Runde. |
-| 🪶 Leichtgewicht | Verringert die Schwerkraft und erleichtert die Steuerung. |
+| Weites Tor | Vergrößert den Abstand zwischen den Röhren. |
+| Münz-Magnet | Zieht Taler und Diamanten aus der Umgebung an. |
+| Taler-Boost | Erhöht den Wert eingesammelter Taler. |
+| Schutzschild | Schützt vor Treffern während einer Runde. |
+| Leichtgewicht | Verringert die Schwerkraft und erleichtert die Steuerung. |
 
 Jedes Upgrade kann mehrfach verbessert werden. Arbeite dich bis zur maximalen Ausbaustufe hoch!
 
@@ -66,10 +66,10 @@ Jedes Upgrade kann mehrfach verbessert werden. Arbeite dich bis zur maximalen Au
 
 Gestalte deine Spielwelt mit unterschiedlichen Designs:
 
-- ☀️ **Klassisch** – Der normale freundliche Tageshimmel.
-- 🌇 **Abendrot** – Eine warme Atmosphäre zur goldenen Stunde.
-- 🌙 **Nachtschicht** – Dunkler Himmel mit Sternen und Mond.
-- 🌆 **Neon-Stadt** – Eine futuristische Cyberpunk-Welt mit Neonfarben.
+- **Klassisch** – Der normale freundliche Tageshimmel.
+- **Abendrot** – Eine warme Atmosphäre zur goldenen Stunde.
+- **Nachtschicht** – Dunkler Himmel mit Sternen und Mond.
+- **Neon-Stadt** – Eine futuristische Cyberpunk-Welt mit Neonfarben.
 
 Die Themes können mit deinen gesammelten Talern freigeschaltet werden.
 
