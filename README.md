@@ -1,7 +1,7 @@
 # SERTUL-GAME
 
 <p align="center">
-  <strong>Das inoffizielle Fan-Game rund um SertulGames!</strong>
+  <strong>Das offizielle Fan-Game rund um SertulGames!</strong>
   <br>
   Sammle Taler, weiche Hindernissen aus und werde zur Sertul-Legende!
 </p>
@@ -10,11 +10,12 @@
   <img src="sertul-game-1.0/assets/logo.png" alt="SertulGames Logo" width="120">
 </p>
 
+
 <p align="center">
-  ![Version](https://img.shields.io/badge/Version-6.0-blue?style=for-the-badge)
-  ![Genre](https://img.shields.io/badge/Genre-Arcade-orange?style=for-the-badge)
-  ![Platform](https://img.shields.io/badge/Platform-Browser-green?style=for-the-badge)
-  ![Language](https://img.shields.io/badge/Language-German-red?style=for-the-badge)
+  <img src="https://img.shields.io/badge/Version-6.0-blue?style=for-the-badge" alt="Version 6.0">
+  <img src="https://img.shields.io/badge/Genre-Arcade-orange?style=for-the-badge" alt="Genre Arcade">
+  <img src="https://img.shields.io/badge/Platform-Browser-green?style=for-the-badge" alt="Platform Browser">
+  <img src="https://img.shields.io/badge/Language-German-red?style=for-the-badge" alt="Language German">
 </p>
 
 ---
