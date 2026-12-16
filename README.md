@@ -4,6 +4,8 @@
   <img src="assets/sertul-controller.png" alt="Sertul-Game Logo" width="130">
 </p>
 
+**Spiele das Spiel hier:** https://sertul-game.github.io/sertul-game/ 
+
 <h3 align="center">Das Fan-Game rund um SertulGames</h3>
 
 <p align="center">
