@@ -46,7 +46,7 @@ Wie weit schaffst du es?
 - Erhalte einen zusätzlichen Rundenbonus.
 - Nutze deine gesammelten Taler für Einkäufe im Sertul Store.
 
-### 🛒 Sertul Store
+### Sertul Store
 
 Im eigenen Store kannst du deinen Spielcharakter mit verschiedenen Verbesserungen ausstatten.
 
@@ -73,20 +73,20 @@ Gestalte deine Spielwelt mit unterschiedlichen Designs:
 
 Die Themes können mit deinen gesammelten Talern freigeschaltet werden.
 
-### 🏆 Erfolge & Herausforderungen
+### Erfolge & Herausforderungen
 
 Insgesamt warten **17 verschiedene Erfolge** auf dich!
 
 Beispiele:
 
-- 🐣 Erster Flug – Fliege durch deine erste Röhre.
-- 🎯 Zehnerpack – Erreiche 10 Punkte.
-- 🚀 Im Flow – Erreiche 25 Punkte.
-- 👑 Sertul-Legende – Erreiche 100 Punkte.
-- 💎 Taler-Tycoon – Verdiene insgesamt 2.000 Taler.
-- 🔷 Diamantenjäger – Sammle 10 Diamanten.
-- ⭐ Voll ausgebaut – Verbessere ein Upgrade bis MAX.
-- 🏆 Level 10 – Erreiche Level 10.
+- Erster Flug – Fliege durch deine erste Röhre.
+- Zehnerpack – Erreiche 10 Punkte.
+- Im Flow – Erreiche 25 Punkte.
+- Sertul-Legende – Erreiche 100 Punkte.
+- Taler-Tycoon – Verdiene insgesamt 2.000 Taler.
+- Diamantenjäger – Sammle 10 Diamanten.
+- Voll ausgebaut – Verbessere ein Upgrade bis MAX.
+- Level 10 – Erreiche Level 10.
 
 Für freigeschaltete Erfolge erhältst du zusätzliche Taler!
 
