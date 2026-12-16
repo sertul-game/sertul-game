@@ -1,30 +1,138 @@
-# Sertul-Game v5
+# SERTUL-GAME
 
-## Start
-Öffne `index.html` in einem aktuellen Browser oder starte im Projektordner:
-`python -m http.server 8000`
-Danach `http://localhost:8000` öffnen. Beim ersten Start einmal klicken oder eine Taste drücken, um den Fernseher "einzuschalten" (Browser erlauben Ton erst nach einer Eingabe).
+<p align="center">
+  <img src="assets/sertul-controller.png" alt="Sertul-Game Logo" width="130">
+</p>
+
+<h3 align="center">Das Fan-Game rund um SertulGames</h3>
+
+<p align="center">
+  Steuere den Sertul-Controller, sammle Taler und Diamanten und stelle neue Rekorde auf!
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-6.0-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Genre-Arcade-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Platform-Browser-green?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Language-German-red?style=for-the-badge">
+</p>
+
+---
+
+## Über das Spiel
+
+**Sertul-Game** ist ein Fan-Game rund um den Streamer und YouTuber **SertulGames**.
+
+Steuere den Sertul-Controller durch einen abwechslungsreichen Hindernisparcours, weiche grünen Röhren aus und sammle möglichst viele Taler und Diamanten.
+
+Mit deinen gesammelten Belohnungen kannst du deinen Controller verbessern, neue Designs freischalten und deinen persönlichen Fortschritt ausbauen.
+
+Wie weit schaffst du es?
+
+## Features
+
+### Gameplay
+- Steuerung des Sertul-Controllers.
+- Herausfordernder Hindernisparcours.
+- Grüne Röhren als Hindernisse.
+- Steigende Schwierigkeit.
+- Punkte- und Highscore-System.
+- Taler und Diamanten sammeln.
+- Belohnungen nach jeder Runde.
+
+### Sertul Store
+
+Verbessere deinen Controller mit verschiedenen Upgrades:
+
+| Upgrade | Funktion |
+|---|---|
+| Weites Tor | Vergrößert den Abstand zwischen Hindernissen. |
+| Münz-Magnet | Zieht Taler und Diamanten an. |
+| Taler-Boost | Erhöht den Wert eingesammelter Taler. |
+| Schutzschild | Schützt vor Treffern. |
+| Leichtgewicht | Verringert die Schwerkraft. |
+
+Jedes Upgrade besitzt mehrere Ausbaustufen.
+
+### Themes
+
+Schalte verschiedene Designs für deine Spielwelt frei:
+
+- Klassisch
+- Abendrot
+- Nachtschicht
+- Neon-Stadt
+
+### Erfolge und Herausforderungen
+
+Insgesamt warten 17 verschiedene Erfolge auf dich.
+
+Dazu gehören:
+- Bestimmte Punktzahlen erreichen.
+- Taler und Diamanten sammeln.
+- Upgrades kaufen und verbessern.
+- Neue Level erreichen.
+- Besondere Herausforderungen meistern.
+
+Freigeschaltete Erfolge bringen zusätzliche Taler.
+
+### Level- und XP-System
+- Erfahrungspunkte sammeln.
+- Neue Level erreichen.
+- Taler für Levelaufstiege erhalten.
+- Eigenen Fortschritt verfolgen.
+
+### Speichersystem
+Dein Fortschritt wird automatisch im Browser gespeichert.
+
+Gespeichert werden:
+- Taler und Diamanten.
+- Erfahrungspunkte und Level.
+- Persönlicher Highscore.
+- Gekaufte Upgrades.
+- Freigeschaltete Themes.
+- Erfolge und Statistiken.
+
+Über die Funktion **Fortschritt zurücksetzen** kannst du deinen Spielstand nach einer Bestätigung vollständig zurücksetzen.
+
+### Sound und Musik
+- Hintergrundmusik.
+- Soundeffekte beim Sammeln.
+- Sounds für Käufe und Erfolge.
+- Soundeffekte für besondere Ereignisse.
+- Tonsteuerung direkt im Spiel.
 
 ## Steuerung
-- **Leertaste / Pfeil nach oben / Mausklick:** Fliegen
-- **ESC:** Pause / Zurück zum Hauptmenü / Store schließen
-- **TV-Tasten unten am Fernseher:** Ton (MUTE), Hauptmenü (MENU), Neustart mit Boot-Sound (Power)
 
-## Neu in v5
-- **Taler:** In jeder Lücke liegt eine Münze, dazwischen eine weitere, alle 5 Röhren ein Diamant (5 Taler). Dazu gibt es einen Rundenbonus.
-- **Sertul Store (Hauptmenü oder Game-Over-Dialog):**
-  - Upgrades: Weites Tor, Münz-Magnet, Taler-Boost, Schutzschild, Leichtgewicht
-  - Themes: Abendrot, Nachtschicht, Neon-Stadt
-  - 17 Erfolge mit Taler-Belohnung
-- **Level & XP:** Jede Runde bringt Erfahrung, jedes Level eine Taler-Belohnung.
-- **Schwierigkeit:** Das Tempo steigt langsam mit dem Punktestand.
-- **Sounds:** Boot-Jingle beim Einschalten, eigener Klang beim Zurück ins Menü, Sounds für Münzen, Schild, Kauf und Erfolge.
-- **Logo:** Das Sertul-OS-Logo (`assets/logo.png`) ist im Boot-Screen, in den Fenstern, im Start-Button und als Favicon.
-- **Spielfigur:** Die Umrandung ist jetzt durchgehend dunkel statt weiß.
-- **Monitor:** Der Bildschirm steht jetzt auf einem Standfuß.
-- **Schreibtisch-Szene:** Pixelart-Raum mit Holzschreibtisch, weißer Konsole (ohne Logo) und Controller links, Controller auf dem Schreibtisch sowie Pflanze, Tasse und Logo-Poster.
+| Eingabe | Funktion |
+|---|---|
+| Leertaste | Controller nach oben bewegen |
+| Pfeiltaste nach oben | Controller nach oben bewegen |
+| Mausklick | Controller nach oben bewegen |
+| ESC | Pause / Zurück |
 
-Der Spielstand wird im Browser (localStorage) gespeichert. Den Rekord aus v4 übernimmt das Spiel automatisch.
+## Technologien
 
-## Hintergrundmusik
-Lege deine eigene Audiodatei als `background-music.mp3` direkt neben `index.html` ab. Falls keine MP3-Datei vorhanden ist, läuft automatisch eine eingebaute Melodie.
+- HTML5
+- CSS3
+- JavaScript
+- HTML Canvas
+- LocalStorage
+
+## Fan-Game
+
+Sertul-Game ist ein Fan-Game rund um SertulGames und seine Community.
+
+Das Projekt wurde als Hommage an SertulGames entwickelt und bietet ein eigenes Arcade-Spielerlebnis im Browser.
+
+Es handelt sich um ein Fan-Projekt und nicht um ein offizielles Originalspiel von SertulGames.
+
+Alle Rechte an Namen, Marken und geschützten Inhalten liegen bei den jeweiligen Rechteinhabern.
+
+---
+
+<p align="center">
+  <strong>Viel Spaß beim Spielen!</strong>
+  <br>
+  Stelle neue Rekorde auf und werde zur Sertul-Legende.
+</p>
