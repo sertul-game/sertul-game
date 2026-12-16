@@ -1,4 +1,4 @@
-# 𝐒𝐞𝐫𝐭𝐮𝐥-𝐆𝐚𝐦𝐞
+# Sertul-Game
 
 <p align="center">
   <strong>Das offizielle Fan-Game rund um SertulGames!</strong>
