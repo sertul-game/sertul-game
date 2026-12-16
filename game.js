@@ -104,7 +104,7 @@
   // AUDIO
   // =========================================================
   const music = $("bg-music");
-  music.volume = 0.45;
+  music.volume = 0.2;
   let musicStarted = false;
   let audioMuted = false;
   let audioCtx = null;
