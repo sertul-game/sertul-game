@@ -25,11 +25,11 @@
   ];
 
   const SKINS = [
-    { id: "sertul", name: "Sertul",       rar: "Standard", rk: "std",  price: 0,    img: "assets/sertul-controller.png", trail: null,      desc: "Der Original-Controller." },
-    { id: "tobi",   name: "tobispeedrun", rar: "Selten",   rk: "rare", price: 1500, img: "assets/skins/skin-tobi.png",   trail: "#ff4d4d", desc: "Das Karo-Schwein mit Speedrun-Shirt." },
-    { id: "baer",   name: "Erklärbär",    rar: "Selten",   rk: "rare", price: 2500, img: "assets/skins/skin-baer.png",   trail: "#d9a066", desc: "Kuschelig, klug und immer am Erklären." },
-    { id: "fahd",   name: "Fahd",         rar: "Episch",   rk: "epic", price: 4500, img: "assets/skins/skin-fahd.png",   trail: "#ffb347", desc: "Das Kätzchen mit Funkenspur." },
-    { id: "mars",   name: "Mars Stone",   rar: "Legendär", rk: "leg",  price: 8000, img: "assets/skins/skin-mars.png",   trail: "#ffd84a", desc: "Der Sheriff von Sertul-City. Goldene Spur." }
+    { id: "sertul", name: "Sertul",       rar: "Standard", rk: "std",  price: 0,    img: "assets/sertul-controller.png", trail: null,      desc: "It's Tommy my Homeboys." },
+    { id: "tobi",   name: "tobispeedrun", rar: "Selten",   rk: "rare", price: 1500, img: "assets/skins/skin-tobi.png",   trail: "#ff4d4d", desc: "Das Schwein ist am Aurafarmen." },
+    { id: "baer",   name: "Erklärbär",    rar: "Selten",   rk: "rare", price: 2500, img: "assets/skins/skin-baer.png",   trail: "#d9a066", desc: "Klug und immer am Erklären." },
+    { id: "fahd",   name: "Fahd",         rar: "Episch",   rk: "epic", price: 4500, img: "assets/skins/skin-fahd.png",   trail: "#ffb347", desc: "Gönn den cheeks bro 🙌🔥." },
+    { id: "mars",   name: "Mars Stone",   rar: "Legendär", rk: "leg",  price: 8000, img: "assets/skins/skin-mars.png",   trail: "#ffd84a", desc: "Mars Stone wurde revived." }
   ];
 
   const THEMES = [
