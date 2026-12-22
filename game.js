@@ -1776,7 +1776,7 @@
     const roles = ["Spielidee", "Regie", "Programmierung", "Game Design", "Grafik & Pixel-Art", "Boss-Design", "Level-Design", "Musik & Sound", "Story", "Testing", "Produktion"];
     const el = document.createElement("div");
     el.id = "credits";
-    el.innerHTML = `<div class="cr-roll"><h2>SERTUL-GAME</h2>${roles.map(r => `<h4>${r}</h4><p>tobi7960</p>`).join("")}<h4>Special Thanks</h4><p>Claude</p><h2>Danke fürs Spielen!</h2></div><button type="button">Überspringen</button>`;
+    el.innerHTML = `<div class="cr-roll"><h2>SERTUL-GAME</h2>${roles.map(r => `<h4>${r}</h4><p>tobi7960</p>`).join("")}<h4>Special Thanks</h4><p>Claude & SertulGames</p><h2>Danke fürs Spielen!</h2></div><button type="button">Überspringen</button>`;
     document.querySelector(".tv-screen").appendChild(el);
     el.querySelector("button").addEventListener("click", endCredits);
     el.querySelector(".cr-roll").addEventListener("animationend", endCredits);
