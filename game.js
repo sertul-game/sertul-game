@@ -94,7 +94,6 @@
     // ---- Version 7: die harten Brocken ----
     { id: "s150",  icon: "🔥", name: "Unaufhaltsam",       desc: "Erreiche 150 Punkte.",            reward: 600,  test: s => s.best >= 150 },
     { id: "s250",  icon: "⚡", name: "Röhren-Gott",        desc: "Erreiche 250 Punkte.",            reward: 1500, test: s => s.best >= 250 },
-    { id: "pure",  icon: "🥋", name: "Pure Skill",         desc: "100 Punkte ohne Schutzschild-Upgrade.", reward: 800, test: s => s.stats.bestPure >= 100 },
     { id: "run250", icon: "⚙️", name: "Grinder",           desc: "Spiele 250 Runden.",              reward: 600,  test: s => s.stats.runs >= 250 },
     { id: "run1k", icon: "♾️", name: "Dauerzocker",        desc: "Spiele 750 Runden.",              reward: 2000, test: s => s.stats.runs >= 750 },
     { id: "c10k",  icon: "🤑", name: "Taler-Baron",        desc: "Verdiene insgesamt 10.000 Taler.", reward: 800, test: s => s.stats.coins >= 10000 },
