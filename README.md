@@ -13,7 +13,7 @@
 **Spiele das Spiel hier:** https://sertul-game.github.io/sertul-game/
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-7.0-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Version-8.0-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Genre-Arcade-orange?style=for-the-badge">
   <img src="https://img.shields.io/badge/Platform-Browser-green?style=for-the-badge">
   <img src="https://img.shields.io/badge/Language-German-red?style=for-the-badge">
@@ -193,3 +193,25 @@ Alle Rechte an Namen, Marken und geschützten Inhalten liegen bei den jeweiligen
   <br>
   Stelle neue Rekorde auf und werde zur Sertul-Legende.
 </p>
+
+
+## Testversion – Tastenkürzel
+Während des Spiels (oder im Hauptmenü) setzen die Zahlentasten den Punktestand direkt:
+- `1` → 99 Punkte
+- `2` → 199 Punkte
+- `3` → 299 Punkte
+- `4` → 399 Punkte
+
+Die Tasten funktionieren auch auf dem Nummernblock.
+
+
+## Audio & Startablauf
+- Im Hauptmenü läuft die Lobby-Musik.
+- Nach „Spiel starten“ erscheint ein kurzer Ladebildschirm.
+- Während des Spiels läuft der neu hinzugefügte Gameplay-Track.
+- Während eines Bosskampfs läuft die Boss-Musik; danach kehrt die Gameplay-Musik zurück.
+- Der Decken-Treffer stößt den Spieler nach unten zurück, statt ihn oben festzuhalten.
+
+
+## Credits im Hauptmenü
+Nach dem ersten erfolgreich abgeschlossenen Spieldurchlauf wird im Hauptmenü links oberhalb von „Spiel starten“ der Credits-Button eingeblendet. Er öffnet den Abspann; nach dem Abspann kehrt man ins Hauptmenü zurück.
