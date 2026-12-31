@@ -13,7 +13,8 @@
 **Spiele das Spiel hier:** https://sertul-game.github.io/sertul-game/
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-9.0-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Finished-brightgreen?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Version-10-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Genre-Arcade-orange?style=for-the-badge">
   <img src="https://img.shields.io/badge/Platform-Browser-green?style=for-the-badge">
   <img src="https://img.shields.io/badge/Language-German-red?style=for-the-badge">
