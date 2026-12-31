@@ -1,0 +1,16 @@
+{
+  "name": "Sertul-Game",
+  "short_name": "Sertul",
+  "start_url": "index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#101a2b",
+  "theme_color": "#114a55",
+  "icons": [
+    {
+      "src": "assets/sertul-controller.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
