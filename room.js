@@ -33,11 +33,11 @@
     [".deco.lava", el => el.style.filter = `hue-rotate(${hue += 70}deg)`, "🫧", 330, ["Blubb."]],
     [".deco.shelf", hop, "📚", 180, ["Rumms!"]],
     [".deco.fairy, .fairy", () => document.body.classList.toggle("dark"), "💡", 660, ["Klick."]],
-    [".poster:not(.poster-right)", wiggle, "🐷", 150, ["Oink!"]],
-    [".poster-right", wiggle, "⭐", 440, ["Nicht anfassen!"]],
+    [".poster:not(.poster-right)", wiggle, "🐷", 150, ["1:07:13"]],
+    [".poster-right", wiggle, "⭐", 440, ["König der Incidents."]],
     [".console", hop, "💾", 990, ["Disk wird gelesen..."]],
     [".plant", wiggle, "🍃", 600, ["Gieß mich mal."]],
-    [".mug", hop, "☕", 700, ["Ahh, Kaffee."]],
+    [".mug", hop, "☕", 700, ["Kaffee."]],
     [".desk-controller", el => move(el, [{ rotate: "0deg", scale: 1 }, { rotate: "360deg", scale: 1.4 }, { rotate: "360deg", scale: 1 }], 700), "🎮", 780, ["Combo!"]],
     [".dk.note", wiggle, "🏆", 500, ["Du schaffst das!"]]
   ];
